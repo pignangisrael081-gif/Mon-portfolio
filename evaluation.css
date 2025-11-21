@@ -1,0 +1,22 @@
+body{
+ background-color: blanchedalmond;
+
+}
+ .highlight{
+           background-color: blue;
+           font-weight: bold;
+ }
+ li{
+     color: black;
+ }
+ .special{
+          border: 2px solid black;
+  background-color: grey;
+
+ }
+ 
+ #premier{
+           background-color: yellow;
+
+ }
+ 
